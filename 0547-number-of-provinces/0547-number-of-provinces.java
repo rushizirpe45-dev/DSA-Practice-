@@ -6,7 +6,7 @@ class Solution {
         vis[i]=true;
         while(!q.isEmpty()){
             int front=q.remove();
-            vis[front]=true;
+            // vis[front]=true;
             for(int j=0;j<n;j++){
                 if(adj[front][j]==1 && vis[j]!=true){
                     q.add(j);
