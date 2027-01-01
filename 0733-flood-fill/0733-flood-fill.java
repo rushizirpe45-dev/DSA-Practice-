@@ -1,39 +1,35 @@
 class Solution {
 
-    public int[][] floodFill(int[][] image,
-                             int sr, int sc,
-                             int color) {
 
-        int originalColor = image[sr][sc];
+    public void Dfs(int[][] image,int i,int j,int color,int originalcolor,boolean[][] vis){
+        int m = image.length;
+        int n = image[0].length;
 
-        if (originalColor == color) {
-            return image;
-        }
+        if(i<0 || j<0 || i>=m || j>=n) return ;
 
-        dfs(image, sr, sc, originalColor, color);
+        if(vis[i][j] || image[i][j]!=originalcolor) return ;
 
-        return image;
+        vis[i][j]=true;
+        image[i][j]=color;
+
+
+        Dfs(image,i-1,j,color,originalcolor,vis);
+        Dfs(image,i+1,j,color,originalcolor,vis);
+        Dfs(image,i,j-1,color,originalcolor,vis);
+        Dfs(image,i,j+1,color,originalcolor,vis);
+        
+
     }
 
-    void dfs(int[][] image, int row, int col,
-             int originalColor, int color) {
+    public int[][] floodFill(int[][] image, int sr, int sc, int color) {
+        int m = image.length;
+        int n = image[0].length;
 
-        if (row < 0 || col < 0 ||
-            row >= image.length ||
-            col >= image[0].length ||
-            image[row][col] != originalColor) {
-
-            return;
-        }
-
-        image[row][col] = color;
-
-        dfs(image, row + 1, col, originalColor, color);
-
-        dfs(image, row - 1, col, originalColor, color);
-
-        dfs(image, row, col + 1, originalColor, color);
-
-        dfs(image, row, col - 1, originalColor, color);
+        int originalcolor=image[sr][sc];
+        if(color==originalcolor) return image;
+        boolean[][] vis=new boolean[m][n];
+       
+        Dfs(image,sr,sc,color,originalcolor,vis);
+        return image;
     }
 }
