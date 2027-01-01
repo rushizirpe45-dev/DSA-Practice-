@@ -5,13 +5,10 @@ class Solution {
         int m = image.length;
         int n = image[0].length;
 
-        if(i<0 || j<0 || i>=m || j>=n) return ;
-
-        if(vis[i][j] || image[i][j]!=originalcolor) return ;
+        if(i<0 || j<0 || i>=m || j>=n || vis[i][j] || image[i][j]!=originalcolor) return ;
 
         vis[i][j]=true;
         image[i][j]=color;
-
 
         Dfs(image,i-1,j,color,originalcolor,vis);
         Dfs(image,i+1,j,color,originalcolor,vis);
