@@ -31,6 +31,7 @@
 | [0283-move-zeroes](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0283-move-zeroes/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0733-flood-fill](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0733-flood-fill/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1052-grumpy-bookstore-owner](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/1052-grumpy-bookstore-owner/) | Medium |
@@ -151,6 +152,7 @@
 | [0054-spiral-matrix](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0054-spiral-matrix/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0200-number-of-islands](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0200-number-of-islands/) | Medium |
+| [0733-flood-fill](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0733-flood-fill/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -212,6 +214,7 @@
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0547-number-of-provinces/) | Medium |
+| [0733-flood-fill](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0733-flood-fill/) | Easy |
 | [0841-keys-and-rooms](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0841-keys-and-rooms/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Breadth-First Search
@@ -219,6 +222,7 @@
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0547-number-of-provinces/) | Medium |
+| [0733-flood-fill](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0733-flood-fill/) | Easy |
 | [0841-keys-and-rooms](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0841-keys-and-rooms/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Graph Theory
