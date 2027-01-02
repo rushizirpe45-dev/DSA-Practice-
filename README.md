@@ -34,6 +34,7 @@
 | [0733-flood-fill](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0733-flood-fill/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1020-number-of-enclaves](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/1020-number-of-enclaves/) | Medium |
 | [1052-grumpy-bookstore-owner](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/1052-grumpy-bookstore-owner/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Medium |
@@ -144,6 +145,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0200-number-of-islands](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0547-number-of-provinces/) | Medium |
+| [1020-number-of-enclaves](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/1020-number-of-enclaves/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
@@ -153,6 +155,7 @@
 | [0073-set-matrix-zeroes](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0200-number-of-islands](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0200-number-of-islands/) | Medium |
 | [0733-flood-fill](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0733-flood-fill/) | Easy |
+| [1020-number-of-enclaves](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/1020-number-of-enclaves/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -216,6 +219,7 @@
 | [0547-number-of-provinces](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0547-number-of-provinces/) | Medium |
 | [0733-flood-fill](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0733-flood-fill/) | Easy |
 | [0841-keys-and-rooms](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0841-keys-and-rooms/) | Medium |
+| [1020-number-of-enclaves](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/1020-number-of-enclaves/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -224,6 +228,7 @@
 | [0547-number-of-provinces](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0547-number-of-provinces/) | Medium |
 | [0733-flood-fill](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0733-flood-fill/) | Easy |
 | [0841-keys-and-rooms](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/0841-keys-and-rooms/) | Medium |
+| [1020-number-of-enclaves](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/1020-number-of-enclaves/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/rushizirpe45-dev/DSA-Practice-/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Graph Theory
 | Problem Name | Difficulty |
